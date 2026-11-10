@@ -59,6 +59,13 @@ const char* SharedClientName<dataset::DataSetClient> ="fluid.dataset~";
 template<>
 const char* SharedClientName<labelset::LabelSetClient> ="fluid.labelset~";
 
+// An argument that can name either a DataSet or a DataSeries. If a destination
+// is left out, a temporary fluid.dataset~ is made for it, as for DataSet args
+struct FluidDataTag;
+
+template<>
+const char* SharedClientName<FluidDataTag> ="fluid.dataset~";
+
 
 ////////////////////////////////////////////////////////////////////////////////
 
