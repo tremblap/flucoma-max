@@ -890,7 +890,7 @@
 									"numoutlets" : 4,
 									"outlettype" : [ "", "", "", "" ],
 									"patching_rect" : [ 20.0, 280.0, 270.0, 96.0 ],
-									"text" : "fluid.bufvoiceallocator 32 @frequencies help.2.bufvoiceallocator.freqs @magnitudes help.2.bufvoiceallocator.mags @freqed help.2.bufvoiceallocator.freqed @magned help.2.bufvoiceallocator.magned @voiced help.2.bufvoiceallocator.voiced"
+									"text" : "fluid.bufvoiceallocator~ 32 @frequencies help.2.bufvoiceallocator.freqs @magnitudes help.2.bufvoiceallocator.mags @freqed help.2.bufvoiceallocator.freqed @magned help.2.bufvoiceallocator.magned @voiced help.2.bufvoiceallocator.voiced"
 								}
 
 							}
@@ -914,7 +914,7 @@
 									"filename" : "helpdetails.js",
 									"id" : "obj-5",
 									"ignoreclick" : 1,
-									"jsarguments" : [ "fluid.bufvoiceallocator" ],
+									"jsarguments" : [ "fluid.bufvoiceallocator~" ],
 									"maxclass" : "jsui",
 									"numinlets" : 1,
 									"numoutlets" : 1,
@@ -1160,7 +1160,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 0,
 					"patching_rect" : [ 56.0, 106.0, 229.0, 22.0 ],
-					"text" : "fluid.bufferinterface fluid.bufvoiceallocator"
+					"text" : "fluid.bufferinterface fluid.bufvoiceallocator~"
 				}
 
 			}
@@ -1243,7 +1243,7 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 520.0, 208.0, 247.0, 87.0 ],
-									"text" : "fluid.bufvoiceallocator assigns each channel a voice and outputs three mulit-channel buffers in which each channel represents a voice. The first buffer contains frequencies, the second buffer contains magnitudes and the last buffer tracks the voice state.",
+									"text" : "fluid.bufvoiceallocator~ assigns each channel a voice and outputs three mulit-channel buffers in which each channel represents a voice. The first buffer contains frequencies, the second buffer contains magnitudes and the last buffer tracks the voice state.",
 									"textcolor" : [ 0.501960784313725, 0.501960784313725, 0.501960784313725, 1.0 ]
 								}
 
@@ -1601,7 +1601,7 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 520.0, 130.0, 247.0, 74.0 ],
-									"text" : "fluid.bufvoiceallocator expects two input buffers of the same length, the first being a set of frequencies and the second being a set of magnitudes. The easiest way to do this is using fluid.bufsinefeatures~.",
+									"text" : "fluid.bufvoiceallocator~ expects two input buffers of the same length, the first being a set of frequencies and the second being a set of magnitudes. The easiest way to do this is using fluid.bufsinefeatures~.",
 									"textcolor" : [ 0.501960784313725, 0.501960784313725, 0.501960784313725, 1.0 ]
 								}
 
@@ -1757,7 +1757,7 @@
 									"numoutlets" : 4,
 									"outlettype" : [ "", "", "", "" ],
 									"patching_rect" : [ 20.0, 380.0, 280.0, 96.0 ],
-									"text" : "fluid.bufvoiceallocator 10 @frequencies help.1.bufvoiceallocator.freqs @magnitudes help.1.bufvoiceallocator.mags @freqed help.1.bufvoiceallocator.freqed @magned help.1.bufvoiceallocator.magned @voiced help.1.bufvoiceallocator.voiced"
+									"text" : "fluid.bufvoiceallocator~ 10 @frequencies help.1.bufvoiceallocator.freqs @magnitudes help.1.bufvoiceallocator.mags @freqed help.1.bufvoiceallocator.freqed @magned help.1.bufvoiceallocator.magned @voiced help.1.bufvoiceallocator.voiced"
 								}
 
 							}
@@ -1802,7 +1802,7 @@
 									"filename" : "helpdetails.js",
 									"id" : "obj-5",
 									"ignoreclick" : 1,
-									"jsarguments" : [ "fluid.bufvoiceallocator" ],
+									"jsarguments" : [ "fluid.bufvoiceallocator~" ],
 									"maxclass" : "jsui",
 									"numinlets" : 1,
 									"numoutlets" : 1,
@@ -2082,7 +2082,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 0,
 					"patching_rect" : [ 94.0, 160.0, 281.0, 22.0 ],
-					"text" : "fluid_decomposition.blocking fluid.bufvoiceallocator"
+					"text" : "fluid_decomposition.blocking fluid.bufvoiceallocator~"
 				}
 
 			}
